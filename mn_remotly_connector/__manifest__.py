@@ -25,8 +25,7 @@ Keep Odoo Project and Remotly in perfect sync — both ways.
 Requires a Remotly account. Works on Odoo 18 & 19.
 Free and open source (LGPL-3).
     """,
-    "author": "Moaz Nabil",
-    "website": "https://moaaznabil.com/en/apps/remotly-connector",
+    "author": "MN Apps",
     "support": "moaaznaabilali@gmail.com",
     "license": "LGPL-3",
     "depends": ["base", "mail", "project"],
